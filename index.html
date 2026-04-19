@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hyperpeel Cookies — Kulit Pisang</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config={theme:{extend:{colors:{bg:'#F3F0E6','bg-alt':'#FCFBF5',card:'#E7DFC6',dark:'#3F3A33','dark-hover':'#2A2621',body:'#6A6456',heading:'#3F3A33',accent:'#C49A5A',border:'#DCCFB8',light:'#F3F0E6'},fontFamily:{body:['Libre Baskerville','serif'],heading:['Lora','serif'],mono:['IBM Plex Mono','monospace']}}}}
+  </script>
+  <style>
+    html{-webkit-font-smoothing:antialiased}
+    body{font-family:'Libre Baskerville',serif;color:#6A6456;background:#F3F0E6}
+    h1,h2,h3,h4,h5,h6{font-family:'Lora',serif;color:#3F3A33}
+    details>summary::-webkit-details-marker{display:none}
+    details>summary{list-style:none}
+    .hero-bg{background:linear-gradient(135deg,#3F3A33 0%,#2A2621 100%)}
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 right-0 z-50 h-20 flex items-center px-6" style="background:rgb(243 240 230/0.95);backdrop-filter:blur(4px);border-bottom:1px solid #DCCFB8">
+  <div class="max-w-7xl mx-auto w-full flex items-center justify-between">
+    <a href="#" class="font-heading text-heading text-xl font-semibold tracking-tight flex items-center gap-2">
+      <iconify-icon icon="lucide:cookie" width="22" class="text-accent"></iconify-icon>Hyperpeel
+    </a>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="#bahan" class="font-mono text-xs uppercase tracking-wider text-body hover:text-accent transition-colors">Bahan</a>
+      <a href="#produk" class="font-mono text-xs uppercase tracking-wider text-body hover:text-accent transition-colors">Produk</a>
+      <a href="#kemasan" class="font-mono text-xs uppercase tracking-wider text-body hover:text-accent transition-colors">Kemasan</a>
+      <a href="https://wa.me/6287877457669?text=Halo%2C%20saya%20ingin%20pesan%20Hyperpeel%20Cookies" target="_blank" class="inline-flex items-center gap-2 bg-dark text-light font-mono text-xs uppercase tracking-wider px-6 py-2.5 rounded hover:bg-dark-hover transition-all">
+        <iconify-icon icon="lucide:message-circle" width="14"></iconify-icon>Pesan
+      </a>
+    </div>
+    <button id="menuBtn" class="md:hidden text-heading"><iconify-icon icon="lucide:menu" width="24"></iconify-icon></button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu" class="fixed inset-0 z-[60] hidden">
+  <div class="absolute inset-0 bg-dark/40" id="menuOverlay"></div>
+  <div class="absolute right-0 top-0 bottom-0 w-64 bg-bg p-6 flex flex-col gap-6 shadow-lg">
+    <div class="flex justify-between items-center">
+      <span class="font-heading text-heading font-semibold">Menu</span>
+      <button id="menuClose" class="text-heading"><iconify-icon icon="lucide:x" width="24"></iconify-icon></button>
+    </div>
+    <div class="flex flex-col gap-4">
+      <a href="#bahan" class="font-mono text-sm uppercase tracking-wider text-body hover:text-accent mlink">Bahan</a>
+      <a href="#produk" class="font-mono text-sm uppercase tracking-wider text-body hover:text-accent mlink">Produk</a>
+      <a href="#kemasan" class="font-mono text-sm uppercase tracking-wider text-body hover:text-accent mlink">Kemasan</a>
+      <hr class="border-border">
+      <a href="https://wa.me/6287877457669?text=Halo%2C%20saya%20ingin%20pesan%20Hyperpeel%20Cookies" target="_blank" class="inline-flex items-center justify-center gap-2 bg-dark text-light font-mono text-xs uppercase tracking-wider px-6 py-3 rounded hover:bg-dark-hover transition-all">
+        <iconify-icon icon="lucide:message-circle" width="14"></iconify-icon>Pesan WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero-bg min-h-[600px] flex items-center justify-center pt-20">
+  <div class="text-center px-6 max-w-3xl mx-auto py-24">
+    <span class="font-mono text-xs uppercase tracking-widest font-bold mb-6 inline-block text-accent">Dari Kulit Pisang, Untuk Bumi</span>
+    <h1 class="text-5xl md:text-7xl font-heading tracking-tight leading-[1.1] text-light mb-6">Hyperpeel Cookies</h1>
+    <p class="text-lg md:text-xl leading-relaxed mb-10" style="color:rgb(243 240 230/0.85)">Cookies lembut berbahan kulit pisang, kayu manis & perasan lemon. Kemasan singkong biodegradable.</p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="https://wa.me/6287877457669?text=Halo%2C%20saya%20ingin%20pesan%20Hyperpeel%20Cookies" target="_blank" class="inline-flex items-center gap-2 bg-light text-dark font-mono text-xs uppercase tracking-wider px-8 py-3 rounded hover:bg-card transition-all">
+        <iconify-icon icon="lucide:message-circle" width="16"></iconify-icon>Pesan via WhatsApp
+      </a>
+      <a href="#produk" class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider px-8 py-3 rounded border text-light hover:bg-white/10 transition-all" style="border-color:rgb(243 240 230/0.3)">
+        Lihat Produk<iconify-icon icon="lucide:arrow-down" width="14"></iconify-icon>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BAHAN -->
+<section id="bahan" class="py-24 px-6 bg-bg-alt">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="font-mono text-xs uppercase tracking-widest font-bold text-accent mb-4 block">Komposisi</span>
+      <h2 class="text-3xl md:text-4xl font-heading tracking-tight leading-none">Bahan-Bahan Alami</h2>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+      <div class="bg-bg border border-border rounded-lg p-5 text-center">
+        <iconify-icon icon="lucide:banana" width="28" class="text-accent mb-2"></iconify-icon>
+        <h3 class="font-heading text-base font-medium mb-1">Kulit Pisang</h3>
+        <p class="text-xs" style="color:rgba(106,100,86,0.7)">Bahan utama, kaya serat</p>
+      </div>
+      <div class="bg-bg border border-border rounded-lg p-5 text-center">
+        <iconify-icon icon="lucide:milk" width="28" class="text-accent mb-2"></iconify-icon>
+        <h3 class="font-heading text-base font-medium mb-1">Susu Cair</h3>
+        <p class="text-xs" style="color:rgba(106,100,86,0.7)">Kelembutan alami</p>
+      </div>
+      <div class="bg-bg border border-border rounded-lg p-5 text-center">
+        <iconify-icon icon="lucide:wheat" width="28" class="text-accent mb-2"></iconify-icon>
+        <h3 class="font-heading text-base font-medium mb-1">Tepung Gandum</h3>
+        <p class="text-xs" style="color:rgba(106,100,86,0.7)">Tekstur sempurna</p>
+      </div>
+      <div class="bg-bg border border-border rounded-lg p-5 text-center">
+        <iconify-icon icon="lucide:flame" width="28" class="text-accent mb-2"></iconify-icon>
+        <h3 class="font-heading text-base font-medium mb-1">Kayu Manis</h3>
+        <p class="text-xs" style="color:rgba(106,100,86,0.7)">Aroma hangat khas</p>
+      </div>
+      <div class="bg-bg border border-border rounded-lg p-5 text-center">
+        <iconify-icon icon="lucide:citrus" width="28" class="text-accent mb-2"></iconify-icon>
+        <h3 class="font-heading text-base font-medium mb-1">Perasan Lemon</h3>
+        <p class="text-xs" style="color:rgba(106,100,86,0.7)">Kesegaran alami</p>
+      </div>
+      <div class="bg-bg border border-border rounded-lg p-5 text-center">
+        <iconify-icon icon="lucide:candy" width="28" class="text-accent mb-2"></iconify-icon>
+        <h3 class="font-heading text-base font-medium mb-1">Sedikit Gula</h3>
+        <p class="text-xs" style="color:rgba(106,100,86,0.7)">Minim pemanis</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUK — FOTO ASLI -->
+<section id="produk" class="py-24 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="font-mono text-xs uppercase tracking-widest font-bold text-accent mb-4 block">Produk</span>
+      <h2 class="text-3xl md:text-4xl font-heading tracking-tight leading-none">Hyperpeel Cookies Original</h2>
+    </div>
+    <div class="bg-bg-alt border border-border rounded-lg overflow-hidden shadow-sm">
+      <div class="grid md:grid-cols-2">
+        <div class="relative aspect-square md:aspect-auto bg-card/30">
+          <img src="https://z-cdn-media.chatglm.cn/files/3ddb8bf6-ebb0-404e-9f29-35304e269489.jpeg?auth_key=1876608898-5c89f340518748359ccfec3f442180aa-0-19988daf96b03e43cccdd8f000a95b75" alt="Hyperpeel Cookies Original" class="w-full h-full object-cover">
+          <div class="absolute top-4 left-4 bg-accent text-dark font-mono text-xs uppercase tracking-wider font-bold px-3 py-1.5 rounded">Original</div>
+        </div>
+        <div class="p-8 md:p-10 flex flex-col justify-center">
+          <p class="text-sm uppercase tracking-wider font-mono text-accent mb-3">Varian Original</p>
+          <p class="text-base leading-relaxed mb-6" style="color:rgba(106,100,86,0.8)">Cookies lembut rasa kulit pisang dengan aroma kayu manis dan sentuhan segar lemon. Tanpa pengawet, tanpa pewarna.</p>
+          <div class="grid grid-cols-2 gap-3 mb-6">
+            <div class="bg-bg rounded p-3">
+              <div class="font-mono text-[10px] uppercase tracking-wider mb-1" style="color:rgba(106,100,86,0.6)">Harga</div>
+              <div class="font-heading text-xl font-semibold">Rp 4.000<span class="text-sm font-normal text-body">/pcs</span></div>
+            </div>
+            <div class="bg-bg rounded p-3">
+              <div class="font-mono text-[10px] uppercase tracking-wider mb-1" style="color:rgba(106,100,86,0.6)">Kemasan</div>
+              <div class="font-heading text-xl font-semibold">Singkong</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2 mb-8">
+            <span class="font-mono text-[10px] uppercase tracking-wider bg-card/50 px-3 py-1 rounded">Tanpa Pengawet</span>
+            <span class="font-mono text-[10px] uppercase tracking-wider bg-card/50 px-3 py-1 rounded">Rendah Gula</span>
+            <span class="font-mono text-[10px] uppercase tracking-wider bg-card/50 px-3 py-1 rounded">Eco Packaging</span>
+          </div>
+          <a href="https://wa.me/6287877457669?text=Halo%2C%20saya%20ingin%20pesan%20Hyperpeel%20Cookies%20Original" target="_blank" class="inline-flex items-center justify-center gap-2 bg-dark text-light font-mono text-xs uppercase tracking-wider px-8 py-3 rounded hover:bg-dark-hover transition-all w-full">
+            <iconify-icon icon="lucide:message-circle" width="16"></iconify-icon>Pesan via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEMASAN -->
+<section id="kemasan" class="py-24 px-6 bg-bg-alt">
+  <div class="max-w-3xl mx-auto text-center">
+    <span class="font-mono text-xs uppercase tracking-widest font-bold text-accent mb-4 block">Eco Packaging</span>
+    <h2 class="text-3xl md:text-4xl font-heading tracking-tight leading-none mb-6">Kemasan dari Singkong</h2>
+    <p class="text-base leading-relaxed mb-10" style="color:rgba(106,100,86,0.8)">Kemasan 100% biodegradable dari bahan singkong. Aman untuk makanan dan terurai alami tanpa polusi.</p>
+    <div class="grid grid-cols-3 gap-4 mb-10">
+      <div class="border border-border rounded-lg p-5">
+        <iconify-icon icon="lucide:leaf" width="28" class="text-accent mb-2"></iconify-icon>
+        <h4 class="font-heading text-sm font-medium mb-1">Biodegradable</h4>
+        <p class="text-xs" style="color:rgba(106,100,86,0.7)">Terurai di tanah</p>
+      </div>
+      <div class="border border-border rounded-lg p-5">
+        <iconify-icon icon="lucide:shield-check" width="28" class="text-accent mb-2"></iconify-icon>
+        <h4 class="font-heading text-sm font-medium mb-1">Food Safe</h4>
+        <p class="text-xs" style="color:rgba(106,100,86,0.7)">Aman untuk makanan</p>
+      </div>
+      <div class="border border-border rounded-lg p-5">
+        <iconify-icon icon="lucide:map-pin" width="28" class="text-accent mb-2"></iconify-icon>
+        <h4 class="font-heading text-sm font-medium mb-1">Lokal</h4>
+        <p class="text-xs" style="color:rgba(106,100,86,0.7)">Bahan dari petani lokal</p>
+      </div>
+    </div>
+    <a href="https://wa.me/6287877457669?text=Halo%2C%20saya%20ingin%20pesan%20Hyperpeel%20Cookies" target="_blank" class="inline-flex items-center gap-2 bg-dark text-light font-mono text-xs uppercase tracking-wider px-8 py-3 rounded hover:bg-dark-hover transition-all">
+      <iconify-icon icon="lucide:message-circle" width="16"></iconify-icon>Pesan Sekarang
+    </a>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-20 px-6">
+  <div class="max-w-3xl mx-auto">
+    <div class="bg-dark rounded-lg p-10 md:p-14 text-center relative overflow-hidden">
+      <div class="absolute top-0 left-0 w-32 h-32 rounded-full bg-accent -translate-x-1/2 -translate-y-1/2 opacity-10"></div>
+      <div class="relative z-10">
+        <iconify-icon icon="lucide:cookie" width="40" class="text-accent mb-4"></iconify-icon>
+        <h2 class="text-2xl md:text-3xl font-heading tracking-tight text-light mb-3">Rp 4.000/pcs — Pesan Sekarang</h2>
+        <p class="mb-8" style="color:rgb(243 240 230/0.75)">Langsung hubungi kami via WhatsApp</p>
+        <a href="https://wa.me/6287877457669?text=Halo%2C%20saya%20ingin%20pesan%20Hyperpeel%20Cookies" target="_blank" class="inline-flex items-center gap-2 bg-light text-dark font-mono text-xs uppercase tracking-wider px-8 py-3 rounded hover:bg-card transition-all">
+          <iconify-icon icon="lucide:message-circle" width="16"></iconify-icon>0878-7745-7669
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-border py-10 px-6">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+    <span class="font-heading text-heading text-sm font-semibold flex items-center gap-2"><iconify-icon icon="lucide:cookie" width="18" class="text-accent"></iconify-icon>Hyperpeel Cookies</span>
+    <a href="https://wa.me/6287877457669" target="_blank" class="font-mono text-xs text-body hover:text-accent transition-colors flex items-center gap-1"><iconify-icon icon="lucide:message-circle" width="14" class="text-accent"></iconify-icon>0878-7745-7669</a>
+    <p class="font-mono text-xs" style="color:rgba(106,100,86,0.5)">© 2025 Hyperpeel</p>
+  </div>
+</footer>
+
+<!-- FLOAT WA -->
+<a href="https://wa.me/6287877457669?text=Halo%2C%20saya%20ingin%20pesan%20Hyperpeel%20Cookies" target="_blank" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full flex items-center justify-center shadow-lg transition-all hover:scale-110" title="WhatsApp">
+  <iconify-icon icon="lucide:message-circle" width="26"></iconify-icon>
+</a>
+
+<script>
+  const m=document.getElementById('mobileMenu'),b=document.getElementById('menuBtn'),c=document.getElementById('menuClose'),o=document.getElementById('menuOverlay');
+  b.onclick=()=>{m.classList.remove('hidden');document.body.style.overflow='hidden'};
+  c.onclick=o.onclick=()=>{m.classList.add('hidden');document.body.style.overflow=''};
+  document.querySelectorAll('.mlink').forEach(l=>l.onclick=()=>{m.classList.add('hidden');document.body.style.overflow=''});
+</script>
+</body>
+</html>
